@@ -67,7 +67,7 @@ Samplers:
               GoalSampleRate: 5 # This is a sample rate itself
               FieldList:
                 - service.name
-                - http.target
+                - http.route
                 - http.status_code
                 - http.response.status_code
                 - http.method
